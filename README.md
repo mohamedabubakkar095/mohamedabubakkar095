@@ -1,60 +1,126 @@
-# Hi 👋, I'm Mohamed Abubakkar
+<h1 align="center">Hi 👋, I'm Mohamed Abubakkar</h1>
+<h3 align="center">🚀 Full Stack Developer | Python • Django • React.js • REST APIs</h3>
 
-## 🚀 Python Full Stack Developer
+<p align="center">
+Passionate about building scalable, secure, and user-friendly web applications.
+I enjoy solving real-world problems through clean code and continuously learning modern technologies.
+</p>
 
-I am a passionate Full Stack Developer from India who enjoys building scalable web applications using Python, Django, React, and REST APIs.
+<p align="center">
+<a href="https://github.com/mohamedabubakkar095">
+<img src="https://komarev.com/ghpvc/?username=mohamedabubakkar095&label=Profile%20Views&color=0e75b6&style=flat" />
+</a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-- 🌱 Currently learning AI & Cloud Technologies
-- 💼 Looking for Python Full Stack Developer opportunities
-- 💻 Strong interest in Backend Development
+- 🚀 Full Stack Developer specializing in **Python, Django, React.js, REST APIs, and MySQL**
+- 💻 Passionate about Backend Development & Scalable Web Applications
+- 🤖 Interested in Artificial Intelligence and Modern Web Technologies
+- 🌱 Currently learning **Docker, Cloud Technologies, and AI Integration**
+- 🎯 Looking for **Full Stack Developer** opportunities
 - 📍 Chennai, Tamil Nadu, India
 
 ---
 
-## 🛠 Tech Stack
+# 🛠 Tech Stack
 
 ### Languages
-Python • JavaScript • SQL • HTML5 • CSS3
 
-### Frameworks
-Django • Django REST Framework • React.js • Bootstrap
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+
+### Backend
+
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django)
+![Django REST Framework](https://img.shields.io/badge/DRF-ff1709?style=for-the-badge)
 
 ### Database
-MySQL
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
 
 ### Tools
-Git • GitHub • VS Code • Postman
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
 
 ---
 
-## 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 🤖 AI Resume Analyzer
-AI-powered Resume Analyzer using React, Django REST Framework, MySQL and Gemini AI.
+## 🤖 AI Resume Analyzer
 
-### 📈 Stock Portfolio
-Full Stack Stock Portfolio Management System with Authentication.
-
-### 💼 Job Portal
-Modern Job Portal built with React and Django REST Framework.
-
-### 🌐 Portfolio Website
-https://mohamed-abubakkar.vercel.app
+AI-powered Resume Analyzer built with **React, Django REST Framework, Gemini AI, and MySQL** to analyze resumes, calculate ATS scores, identify missing skills, and provide AI-driven suggestions.
 
 ---
 
-## 📫 Contact
+## 📈 Stock Portfolio
 
-Email: mdabubakkar095@gmail.com
+A Full Stack Stock Portfolio Management System with secure authentication, stock tracking, dashboards, and portfolio management.
 
-Portfolio:
-https://mohamed-abubakkar.vercel.app
+---
 
-GitHub:
-https://github.com/mohamedabubakkar095
+## 💼 Job Portal
 
-LinkedIn:https://www.linkedin.com/in/mohamed-abubakkar/
+A modern Job Portal developed using **React.js** and **Django REST Framework** with JWT authentication and responsive design.
+
+---
+
+## 🌐 Personal Portfolio
+
+A responsive portfolio website showcasing my skills, projects, and achievements.
+
+🔗 **Live:** https://mohamed-abubakkar.vercel.app
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedabubakkar095&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedabubakkar095&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🔥 Contribution Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=mohamedabubakkar095&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 📫 Connect with Me
+
+📧 Email: **your-email@gmail.com**
+
+💼 LinkedIn: **https://www.linkedin.com/in/your-linkedin-profile**
+
+🌐 Portfolio: **https://mohamed-abubakkar.vercel.app**
+
+💻 GitHub: **https://github.com/mohamedabubakkar095**
+
+---
+
+# 💡 Quote
+
+> **"Great software is built with curiosity, consistency, and continuous learning."**
+
+⭐ Thank you for visiting my profile! Feel free to explore my repositories and connect with me.
