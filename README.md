@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi 👋, I'm Mohamed Abubakkar
 
-<!--
-**mohamedabubakkar095/mohamedabubakkar095** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Python Full Stack Developer
 
-Here are some ideas to get you started:
+I am a passionate Full Stack Developer from India who enjoys building scalable web applications using Python, Django, React, and REST APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🌱 Currently learning AI & Cloud Technologies
+- 💼 Looking for Python Full Stack Developer opportunities
+- 💻 Strong interest in Backend Development
+- 📍 Chennai, Tamil Nadu, India
+
+---
+
+## 🛠 Tech Stack
+
+### Languages
+Python • JavaScript • SQL • HTML5 • CSS3
+
+### Frameworks
+Django • Django REST Framework • React.js • Bootstrap
+
+### Database
+MySQL
+
+### Tools
+Git • GitHub • VS Code • Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 AI Resume Analyzer
+AI-powered Resume Analyzer using React, Django REST Framework, MySQL and Gemini AI.
+
+### 📈 Stock Portfolio
+Full Stack Stock Portfolio Management System with Authentication.
+
+### 💼 Job Portal
+Modern Job Portal built with React and Django REST Framework.
+
+### 🌐 Portfolio Website
+https://mohamed-abubakkar.vercel.app
+
+---
+
+## 📫 Contact
+
+Email: mdabubakkar095@gmail.com
+
+Portfolio:
+https://mohamed-abubakkar.vercel.app
+
+GitHub:
+https://github.com/mohamedabubakkar095
+
+LinkedIn:https://www.linkedin.com/in/mohamed-abubakkar/
