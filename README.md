@@ -87,40 +87,34 @@ Full Stack Job Portal using React.js, Django REST Framework and JWT Authenticati
 ## 📊 GitHub Statistics
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedabubakkar095&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
-
-</p>
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=mohamedabubakkar095&theme=tokyonight&hide_border=true"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedabubakkar095&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedabubakkar095&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-# 📈 Contribution Graph
+## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedabubakkar095&theme=tokyo-night"/>
-
+  <img src="https://streak-stats.demolab.com?user=mohamedabubakkar095&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+## 📈 Contribution Graph
 
 <p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mohamedabubakkar095&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedabubakkar095&theme=tokyo-night" />
 </p>
 
 ---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mohamedabubakkar095&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
+</p>
+
 
 # 📫 Connect With Me
 
