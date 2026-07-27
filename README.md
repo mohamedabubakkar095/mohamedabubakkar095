@@ -20,13 +20,10 @@ I enjoy solving real-world problems through clean code and continuously learning
 - 🚀 Full Stack Developer specializing in **Python, Django, React.js, REST APIs, and MySQL**
 - 💻 Passionate about Backend Development & Scalable Web Applications
 - 🤖 Interested in Artificial Intelligence and Modern Web Technologies
-- 🌱 Currently learning **Docker, Cloud Technologies, and AI Integration**
 - 🎯 Looking for **Full Stack Developer** opportunities
 - 📍 Chennai, Tamil Nadu, India
 
 ---
-
-# 🛠 Tech Stack
 
 ## 🛠 Tech Stack
 
@@ -47,8 +44,6 @@ I enjoy solving real-world problems through clean code and continuously learning
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
 
 </p>
-
-## 🛠 Tech Stack
 
 
 
@@ -112,29 +107,35 @@ A responsive portfolio website showcasing my skills, projects, and achievements.
 
 # 📊 GitHub Statistics
 
-# 📊 GitHub Statistics
-...stats cards...
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohamedabubakkar095&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedabubakkar095&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ## 🔥 GitHub Streak
-...streak card...
 
-## 🏆 GitHub Trophies
-...trophies...
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=mohamedabubakkar095&theme=tokyonight&hide_border=true"/>
+</p>
 
----
+## 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedabubakkar095&theme=tokyo-night"/>
+</p>
 
 
----
+# 🏆 GitHub Trophies
 
-# 📫 Connect with Me
+<p align="center">
 
-📧 Email: **your-email@gmail.com**
+<img src="https://github-profile-trophy.vercel.app/?username=mohamedabubakkar095&theme=tokyonight&no-frame=true&row=1&column=6"/>
 
-💼 LinkedIn: **https://www.linkedin.com/in/your-linkedin-profile**
+</p>
 
-🌐 Portfolio: **https://mohamed-abubakkar.vercel.app**
-
-💻 GitHub: **https://github.com/mohamedabubakkar095**
 
 ---
 
