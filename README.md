@@ -1,116 +1,107 @@
 
-<div align="center">
+<h1 align="center">Hi 👋, I'm Mohamed Abubakkar</h1>
+<h3 align="center">Python Full Stack Developer | Backend Developer | AI Enthusiast</h3>
 
-# Hi, I'm Mohamed Abubakkar 👋
-
-### Python Full Stack Developer | Backend Developer
-
-Building scalable web applications and real-world backend solutions.
-
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Python+Developer;FastAPI+%7C+Django+%7C+Flask;React.js+%7C+Node.js;Building+Real-World+Projects" />
+<p align="center">
+  Building scalable web applications, REST APIs, and AI-powered solutions.
 </p>
 
-<p>
-  <a href="https://github.com/mohamedabubakkar095">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://mohamed-abubakkar.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mohamedabubakkar095&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
-
-</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- Passionate Python Full Stack Developer.
-- Hands-on experience in building real-world web applications.
-- Focused on backend development and REST API design.
-- Experienced in database integration and CRUD operations.
-- Interested in scalable application architecture.
-- Always learning and improving my development skills.
-
-## 🛠️ Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Languages | Python, JavaScript |
-| Backend | FastAPI, Django, Flask, Node.js, Express.js |
-| Frontend | React.js, TypeScript |
-| Databases | PostgreSQL, MySQL, MongoDB |
-| Tools | Git, GitHub, Postman, Redis |
-| Concepts | REST APIs, JWT, CRUD, Authentication |
-
-## 🚀 Featured Projects
-
-### 1. Omsritara – Real Estate Management System
-- Property management and CRUD operations.
-- Admin and Agent role-based access control.
-- REST API integration and data management.
-
-**Tech:** Node.js, Express.js, React.js, TypeScript, MongoDB, Redis.
-
-### 2. Student Management System
-- Student CRUD application.
-- PostgreSQL database integration.
-- Backend API development.
-
-**Tech:** Python, Flask, SQLAlchemy, PostgreSQL.
-
-### 3. ShopSphere – E-commerce Application
-- Developing an e-commerce backend.
-- Database design and API development.
-- File upload functionality.
-
-**Tech:** FastAPI, PostgreSQL, React.js.
-
-### 4. AI Resume Analyzer
-- AI-powered resume analysis.
-- Gemini API integration.
-- JWT authentication.
-
-**Tech:** Python, Django REST Framework, MySQL, Gemini API.
-
-## 📚 Currently Learning
-
-- Advanced Python
-- FastAPI & Django
-- PostgreSQL Optimization
-- System Design
-- Backend Architecture
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mohamedabubakkar095&show_icons=true&theme=tokyonight" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedabubakkar095&layout=compact&theme=tokyonight" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=mohamedabubakkar095&theme=tokyonight" height="165"/>
-
-</div>
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/mohamedabubakkar095">GitHub</a> •
-<a href="https://mohamed-abubakkar.vercel.app">Portfolio</a> •
-<a href="https://www.linkedin.com/">LinkedIn</a>
-
-</div>
+- 💼 Python Full Stack Developer with 1 year of development experience.
+- 🐍 Strong foundation in Python, Django, and Django REST Framework.
+- ⚡ Learning and building backend applications using FastAPI.
+- 🌐 Experience developing REST APIs and full-stack web applications.
+- 🗄️ Working with PostgreSQL, MySQL, and MongoDB.
+- 🤖 Interested in Generative AI, LLM applications, and AI Agents.
+- 🚀 Passionate about building real-world applications and solving problems.
 
 ---
 
-<div align="center">
+## 🛠️ Technical Skills
 
-### 💡 "Code. Build. Learn. Repeat."
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js" />
+</p>
 
-Thanks for visiting my profile! ⭐
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express" />
+</p>
 
-</div>
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+</p>
+
+### Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,docker" />
+</p>
+
+### Additional Skills
+- Django REST Framework
+- REST API Development
+- JWT Authentication
+- CRUD Operations
+- API Integration
+- Database Design
+- Axios
+- React Hooks
+- AI API Integration
+- Generative AI Fundamentals
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Stock Portfolio Management System
+- Developed a full-stack stock portfolio management application.
+- Built REST APIs using Django REST Framework.
+- Implemented JWT authentication.
+- Integrated live stock price data.
+- Developed portfolio tracking, profit/loss calculations, charts, and filtering.
+- Technologies: Python, Django, DRF, React.js, MySQL.
+
+### 2. Node.js Full Stack Application
+- Developed backend functionality using Node.js and Express.js.
+- Implemented REST API endpoints and database integration.
+- Worked on frontend and backend integration.
+- Technologies: Node.js, Express.js, JavaScript, MongoDB, React.js.
+
+---
+
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://linkedin.com/in/mohamed-abubakkar" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/mohamedabubakkar095" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+ 
+</p>
+
+---
+
+<p align="center">
+  ⭐ Always learning, building, and improving as a developer.
+</p>
+
 
